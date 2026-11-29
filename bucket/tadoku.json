@@ -1,12 +1,12 @@
 {
-    "version": "1.11.2",
+    "version": "1.12.0",
     "description": "Blazingly Fast™ Visual Novel tracker",
     "homepage": "https://github.com/Eroge-Abyss/tadoku",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Eroge-Abyss/tadoku/releases/download/app-v1.11.2/Tadoku_1.11.2_x64-setup.exe#/dl.7z",
-            "hash": "83ab05094dad66ddb65877959a3b5868ac9a2e86ed8299ab5ed31d7ebe19cae9"
+            "url": "https://github.com/Eroge-Abyss/tadoku/releases/download/app-v1.12.0/Tadoku_1.12.0_x64-setup.exe#/dl.7z",
+            "hash": "3443b80a32715e0b0a77b98e78ee5c1fbfafb61ead62ed8b2a25ac10c0be2c51"
         }
     },
     "bin": "tadoku.exe",
