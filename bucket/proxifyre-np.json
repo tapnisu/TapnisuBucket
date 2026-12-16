@@ -1,21 +1,21 @@
 {
-    "version": "2.10.1",
+    "version": "2.11.0",
     "description": "A Windows SOCKS5 proxifier leveraging NDISAPI to transparently route TCP and UDP traffic on a per-app basis.",
     "homepage": "https://github.com/wiresock/proxifyre",
     "license": "AGPL-3.0",
     "depends": "ndisapi-np",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wiresock/proxifyre/releases/download/v2.10.1/ProxiFyre-2.10.1-win-x64.msi",
-            "hash": "63cb455ee755f291deda3ad4b2fbf3c7062e7dbc5c416b77dc3311a4bdfead4e"
+            "url": "https://github.com/wiresock/proxifyre/releases/download/v2.11.0/ProxiFyre-2.11.0-win-x64.msi",
+            "hash": "1253e065d3521f9d2e8d6b5dd886b1445adaa50767c4d869ac53722c92b8228c"
         },
         "32bit": {
-            "url": "https://github.com/wiresock/proxifyre/releases/download/v2.10.1/ProxiFyre-2.10.1-win-x86.msi",
-            "hash": "0a5ecf633614b9b07f71a6f92439c10e37cfc45e863698721237a8a3bb903b3f"
+            "url": "https://github.com/wiresock/proxifyre/releases/download/v2.11.0/ProxiFyre-2.11.0-win-x86.msi",
+            "hash": "e4a0b8fb5ec74f9942ea00ba1ff71435fd8f42aee977b7095778c845050bd46e"
         },
         "arm64": {
-            "url": "https://github.com/wiresock/proxifyre/releases/download/v2.10.1/ProxiFyre-2.10.1-win-arm64.msi",
-            "hash": "051bb2776cbcef3a056ec73cf7bd189cc9ceb6f81d1845a972fb5043fd0fb654"
+            "url": "https://github.com/wiresock/proxifyre/releases/download/v2.11.0/ProxiFyre-2.11.0-win-arm64.msi",
+            "hash": "1910c82f66c644a28ab2427de64f8add40b6f6604a1f59f968d9bef404f55c15"
         }
     },
     "installer": {
