@@ -1,0 +1,13 @@
+{
+    "version": "3.3.1",
+    "description": "CLI tool for converting your images into ASCII art",
+    "homepage": "https://github.com/tapnisu/tapciify",
+    "license": "MIT",
+    "url": "https://github.com/tapnisu/tapciify/releases/download/v3.3.1/tapciify-x86_64-pc-windows-msvc.zip",
+    "hash": "2a1bb7e0c180711d58947dc9700909974df4bccdf5ce6e381d00d392f19a7545",
+    "bin": "tapciify.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/tapnisu/tapciify/releases/download/v$version/tapciify-x86_64-pc-windows-msvc.zip"
+    }
+}
