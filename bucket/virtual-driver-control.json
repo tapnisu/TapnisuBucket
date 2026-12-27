@@ -1,0 +1,29 @@
+{
+    "version": "26.12.3",
+    "description": "Add virtual monitors to your windows 10/11 device! Works with VR, OBS, Sunshine, and/or any desktop sharing software.",
+    "homepage": "https://github.com/VirtualDrivers/Virtual-Display-Driver",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/VirtualDrivers/Virtual-Display-Driver/releases/download/26.12.3/VirtualDriverControl-2.0.1-x64.exe#/VirtualDriverControl.exe",
+            "hash": "875b905fdc1b4b589f99bf96cdfa31cb3b813e7755738645326cee80e275f1cc"
+        }
+    },
+    "shortcuts": [
+        [
+            "VirtualDriverControl.exe",
+            "Virtual Driver Control"
+        ]
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/VirtualDrivers/Virtual-Display-Driver/releases/latest",
+        "regex": "download/(?<tag>[\\d.]+)/VirtualDriverControl-(?<control>[\\d.]+)-x64\\.exe"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/VirtualDrivers/Virtual-Display-Driver/releases/download/$version/VirtualDriverControl-$matchControl-x64.exe#/VirtualDriverControl.exe"
+            }
+        }
+    }
+}
