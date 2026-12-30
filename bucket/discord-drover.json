@@ -1,0 +1,20 @@
+{
+    "version": "0.11",
+    "description": "Adds HTTP/SOCKS5 proxy support to Discord for Windows, including voice and video (UDP). Helps bypass local voice chat restrictions even without a proxy.",
+    "homepage": "https://github.com/hdrover/discord-drover",
+    "license": "UNLICENSED",
+    "url": "https://github.com/hdrover/discord-drover/releases/download/v0.11/drover-v0.11.zip",
+    "hash": "e5dbe058d96c15d27a1b19bc4fe39369ce3a0e127269e21ad87888d1a9633d38",
+    "shortcuts": [
+        [
+            "drover.exe",
+            "Drover"
+        ]
+    ],
+    "extract_dir": "drover",
+    "persist": "drover.ini",
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/hdrover/discord-drover/releases/download/v$version/drover-v$version.zip"
+    }
+}
